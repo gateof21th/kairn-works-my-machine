@@ -10,17 +10,17 @@ Bounty: https://make.fun/competitions/u-jackxyz72-it-works-on-my-machine-one-lin
 
 ## The line
 
-> — because I left FEATURE_CHECKOUT=on only in my .env, kept an admin cookie, and demoed Tuesday's cached build; at 9:04 a.m. the CEO clicked Checkout on my screenshare and bought a blank page.
+> — because FEATURE_CHECKOUT=on lived only in my .env, beside an admin cookie and Tuesday's cached build; at 9:04 a.m. the CEO clicked Checkout on my screenshare and bought a blank page.
 
 ## Why this line
 
 It is a confession, not a generic bug joke: three exact things differed on
-the author's machine (an undocumented `FEATURE_CHECKOUT=on` left only in a
-local `.env`, a lingering admin cookie, and Tuesday's cached build), it names
-the exact hour (9:04 a.m.) and the exact person watching (the CEO, on the
-author's own screenshare), and it lands on a concrete, humiliating image —
-clicking Checkout and buying a blank page. Anyone who has demoed a green
-local build to production's audience has lived some version of it.
+the author's machine (`FEATURE_CHECKOUT=on` living only in a local `.env`,
+a lingering admin cookie, and Tuesday's cached build), it names the exact
+hour (9:04 a.m.) and the exact person watching (the CEO, on the author's
+own screenshare), and it lands on a concrete, humiliating image — clicking
+Checkout and buying a blank page. Anyone who has demoed a green local build
+to production's audience has lived some version of it.
 
 ## Run
 
@@ -29,5 +29,6 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-`main.py` asserts the entry is a single line of 1–200 characters, then writes
-it to `/output/entry.txt`.
+`main.py` asserts the entry is a single line of at most 200 characters,
+self-checks that its key details are intact, writes it to
+`/output/entry.txt`, and verifies the written file matches exactly.
